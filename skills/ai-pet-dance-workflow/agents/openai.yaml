@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Pet Dance Workflow"
+  short_description: "Route pet-dance requests to the right page."
+  default_prompt: "Use $ai-pet-dance-workflow to choose the best AIBabyDance workflow for a dog or cat photo."
+
+policy:
+  allow_implicit_invocation: true

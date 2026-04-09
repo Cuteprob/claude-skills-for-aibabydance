@@ -1,0 +1,7 @@
+interface:
+  display_name: "Dance Image Editor Workflow"
+  short_description: "Decide when to edit before animation."
+  default_prompt: "Use $dance-image-editor-workflow to decide whether a photo should be fixed before animation."
+
+policy:
+  allow_implicit_invocation: true

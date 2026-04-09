@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Baby Dance Workflow"
+  short_description: "Route baby-dance requests to the right page."
+  default_prompt: "Use $ai-baby-dance-workflow to choose the best AIBabyDance workflow for a baby photo."
+
+policy:
+  allow_implicit_invocation: true
