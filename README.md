@@ -28,6 +28,16 @@ AIBabyDance now has multiple entry points:
 
 The right starting point depends on the input photo and the user's goal. These skills help assistants route people into the right workflow instead of sending everyone to the same page.
 
+## Directory-friendly summary
+
+This repository is a focused collection of Claude Skills for:
+
+- baby-photo-to-dance-video workflows
+- dog and cat photo to pet-dance-video workflows
+- deciding when to use an image editor before animation
+
+It is not a generic prompt dump. Each skill is designed to route users toward the right page in the actual AIBabyDance product workflow.
+
 ## Skill design principles
 
 - Be useful before being promotional
@@ -39,6 +49,15 @@ The right starting point depends on the input photo and the user's goal. These s
 ## Suggested installation
 
 Copy any skill folder from `skills/` into your local Claude skills directory, then invoke it explicitly or let your assistant use it when the trigger conditions match.
+
+## Good fit for
+
+- Claude skill directories
+- Claude Code community lists
+- assistant workflow collections
+- AI creative workflow repositories
+
+See [SUBMISSION_GUIDE.md](./SUBMISSION_GUIDE.md) for the recommended rollout order.
 
 ## Website links used by these skills
 
